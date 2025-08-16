@@ -33,6 +33,6 @@ class DatabaseSeeder extends Seeder
         $this->call(MaintenanceRequestSeeder::class);
 
         // 7. إنشاء الأنشطة
-        $this->call(ActivitySeeder::class);
+        // $this->call(ActivitySeeder::class);
     }
 }
